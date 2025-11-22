@@ -24,7 +24,6 @@ Technology Stack
   
 Installation & Usage:
   1. Clone the Repositorygit clone [https://github.com/yashdhoble/-InLighnX_FTP_Cracker.git]
-      cd Advanced-FTP-Auditor
   2. Install Dependencies:
     pip install -r requirements.txt
   3. Run the Application
